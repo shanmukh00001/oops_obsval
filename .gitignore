@@ -1,0 +1,7 @@
+# Obsidian ephemeral workspace & cache files (prevent noisy merge conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.trash/
+.DS_Store
+Thumbs.db
